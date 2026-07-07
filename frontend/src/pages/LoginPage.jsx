@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Mail, Lock, Eye, EyeOff } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
-import GoogleLoginButton from '../components/GoogleLoginButton';
+//import GoogleLoginButton from '../components/GoogleLoginButton';
 
 const LoginPage = () => {
   const [form, setForm] = useState({ email: '', password: '' });
@@ -86,16 +86,7 @@ const LoginPage = () => {
   📱 Login with Phone Number
 </Link>
 
-{/* Google Login */}
-<div className="relative my-2">
-  <div className="absolute inset-0 flex items-center">
-    <div className="w-full border-t border-gray-200 dark:border-gray-600"/>
-  </div>
-  <div className="relative flex justify-center text-xs">
-    <span className="px-3 bg-white dark:bg-gray-800 text-gray-400 font-bold">OR</span>
-  </div>
-</div>
-<GoogleLoginButton />
+
 
           <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-5">
             Don't have an account?{' '}
