@@ -10,6 +10,8 @@ const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID || '';
 
 import axios from 'axios';
 
+axios.defaults.baseURL = import.meta.env.VITE_API_URL || '';
+
 const token = localStorage.getItem('apnaration_token');
 if (token) {
   axios.defaults.headers.common['Authorization'] = `Bearer ${token}`;
